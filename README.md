@@ -1,17 +1,17 @@
-<h1 align="center">🍥 API Naruto 🍥</h1> 
+<h1 align="center">API Naruto</h1> 
 <p align="center"> <img src="shuriken.gif" width="120" alt="Shuriken girando"></p> 
 <p align="center"> API REST feita com <b>Java</b> e <b>Spring Boot</b> para cadastrar os personagens do mundo ninja. </p> 
 <hr> 
-<h2>📜 Sobre o projeto</h2> 
+<h2>Sobre o projeto</h2> 
 <p> Este projeto permite criar, listar, alterar e deletar personagens de Naruto. Cada personagem guarda informações como nome, elemento, vila e se é Jinchuriki, Kage ou Nukenin. </p> 
-<h2>🛠️ Tecnologias</h2> 
+<h2>Tecnologias</h2> 
 <ul> 
   <li>Java</li> 
   <li>Spring Boot</li> 
   <li>Spring Data JPA</li>
   <li>Banco de dados relacional</li> 
 </ul> 
-<h2>🥷 Campos do Personagem</h2> 
+<h2>Campos do Personagem</h2> 
 <table> 
   <tr> 
     <th>Campo</th> 
@@ -42,7 +42,7 @@
     <td>Se é um ninja renegado</td> 
   </tr>
 </table>
-<h2>🔗 Endpoints</h2> 
+<h2>Endpoints</h2> 
 <table> 
   <tr> 
     <th>Método</th> 
@@ -63,10 +63,11 @@
   </tr> <tr> <td>DELETE</td> 
     <td>/api/personagem/{id}</td> 
     <td>Deleta um personagem</td>
-  </tr> </table> 
-  <h2>📦 Exemplo de JSON</h2> 
+  </tr> 
+</table> 
+  <h2>Exemplo de JSON</h2> 
   <pre> { "nome": "Naruto Uzumaki", "sexo": "Masculino", "elemento": "Vento", "jinchuriki": "Kurama", "vila": "Konoha", "kage": "Hokage", "nukenin": "Não" } </pre> 
-  <h2>▶️ Como rodar</h2> 
+  <h2>Como rodar</h2> 
   <ol> 
     <li>Clone o repositório.</li> 
     <li>Configure o banco de dados no arquivo <code>application.properties</code>.</li> 
